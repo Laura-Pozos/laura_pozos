@@ -256,8 +256,8 @@ veremos las diferencias clave entre ambos tipos de pasos.
 
 ---
 
-- [← Anterior](./02-tipos-variables.html)
-- [Siguiente →](./04-data-vs-proc.html)
+[← Anterior](./02-tipos-variables.html)
+| [Siguiente →](./04-data-vs-proc.html)
 
 ---
 
