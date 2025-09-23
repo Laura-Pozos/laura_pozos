@@ -172,9 +172,14 @@ Crea un dataset con información de productos:
 - `prima`: numérico (ej: 499.99)
 - `canal`: numérico (ej: 2)
 
+## 🔗 Próximo tutorial
+
+En [3. Librerías y Datasets](./03-librerias.html) aprenderemos sobre dónde se guardan las tablas.
+
 ---
 
-[← Anterior](./01-introduccion.html) | [Siguiente →](./03-librerias.html)
+[← Anterior](./01-intriduccion.html) | [Siguiente →](./03-librerias.html)
+
 ---
 
 [← Volver al inicio](./index.html)
