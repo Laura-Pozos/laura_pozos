@@ -172,11 +172,9 @@ Crea un dataset con información de productos:
 - `prima`: numérico (ej: 499.99)
 - `canal`: numérico (ej: 2)
 
-## 🔗 Enlaces relacionados
+---
 
-- [← 1. Introducción a SAS](./01-introduccion.html)
-- [3. Librerías y datasets →](./03-librerias.html)
-
+[← Anterior](./01-introduccion.html) | [Siguiente →](./03-librerias.html)
 ---
 
 [← Volver al inicio](./index.html)
