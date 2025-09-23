@@ -73,7 +73,7 @@ Intenta crear un dataset con información sobre ti:
 - Tu ciudad
 - Tu trabajo
 
-## 🔗 Próximo tutorial
+## 🔗 Próxima guía 
 
 En [2. Tipos de variables](./02-tipos-variables.html) aprenderemos en detalle sobre variables numéricas y de texto en SAS.
 
