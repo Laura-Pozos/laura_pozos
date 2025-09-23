@@ -31,7 +31,7 @@ run;
 - **Permanentes**: los datos se guardan en disco.
 - **Útil para**: datos importantes que quieras consultar posteriormente y análisis recurrentes.
 
-## 🔧 Crear una librería permanente
+## Crear una librería permanente
 
 > **Nota**: ajusta la ruta a tu sistema (Windows, Linux, etc.). En Windows, por ejemplo:
 
@@ -102,7 +102,7 @@ Variables en MILIB.EMPLEADOS
 3   salario       Num     8
 ```
 
-## 🎯 Ejemplo práctico completo
+## 🎯 Ejemplo práctico
 
 ```sas
 /* 1) Crear/Asignar librería del proyecto */
@@ -141,7 +141,7 @@ proc print data=proyecto.ventas_enero;
 run;
 ```
 
-## 📊 Trabajar con múltiples tablas
+## Trabajar con múltiples tablas
 
 ### Copiar tablas entre librerías
 
@@ -176,7 +176,7 @@ data proyecto.ventas_completas;
 run;
 ```
 
-## 🗂️ Buenas prácticas para librerías
+## Buenas prácticas para librerías
 
 ```sas
 /* 1) Nombres descriptivos */
@@ -249,7 +249,7 @@ run;
 5. **Reasigna** la librería y comprueba que los datos siguen ahí.
 
 
-🔗 Próxima guía
+## 🔗 Próxima guía
 
 En 4. DATA Step vs PROC Step (./04-data-vs-proc.html)
 veremos las diferencias clave entre ambos tipos de pasos.
