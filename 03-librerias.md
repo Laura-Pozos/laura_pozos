@@ -249,10 +249,15 @@ run;
 5. **Reasigna** la librería y comprueba que los datos siguen ahí.
 
 
-## 🔗 Enlaces relacionados
+🔗 Próxima guía
 
-- [← 2. Introducción a SAS](./01-introduccion.html)
-- [4. DATA Step vs PROC Step →](./04-data-vs-proc.html)
+En 4. DATA Step vs PROC Step (./04-data-vs-proc.html)
+veremos las diferencias clave entre ambos tipos de pasos.
+
+---
+
+- [← Anterior](./02-tipos-variables.html)
+- [Siguiente →](./04-data-vs-proc.html)
 
 ---
 
