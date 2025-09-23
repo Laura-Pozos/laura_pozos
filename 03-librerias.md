@@ -248,10 +248,16 @@ run;
 4. **Cierra SAS** y vuelve a abrirlo.
 5. **Reasigna** la librería y comprueba que los datos siguen ahí.
 
-## 🔗 Próxima guía
 
-En la [Guía 4: DATA Step vs PROC Step](./04-data-vs-proc.md) veremos las diferencias clave entre ambos tipos de pasos.
+## 🔗 Enlaces relacionados
+
+- [← 2. Introducción a SAS](./01-introduccion.html)
+- [4. DATA Step vs PROC Step →](./04-data-vs-proc.html)
 
 ---
 
-[← Volver al inicio](./index.md) | [Siguiente guía →](./04-data-vs-proc.md)
+[← Volver al inicio](./index.html)
+
+*¿Te ha sido útil este tutorial? ¡Compártelo en LinkedIn!*
+
+
