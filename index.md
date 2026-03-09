@@ -13,7 +13,7 @@ Como siempre, los inicios no fueron fáciles, pero sí muy satisfactorios. Para 
 - [1. Introducción a SAS - Primeros pasos](./01-introduccion.html)
 - [2. Tipos de variables en SAS](./02-tipos-variables.html)
 - [3. Librerías y datasets](./03-librerias.html)
-- [4. DATA Step vs PROC Step](./04-data-vs-proc.html)
+- [4. Pasos DATA vs Pasos PROC](./04-data-vs-proc.html)
 
 ### 2. Manipulación de Datos
 - [5. Importar y exportar datos](./05-importar-exportar.html)  
