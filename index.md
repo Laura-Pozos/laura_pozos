@@ -53,4 +53,4 @@ Esta web se actualiza regularmente con nuevos tutoriales y ejemplos. ¡Sígueme 
 
 ---
 
-*Última actualización: Agosto 2025*
+*Última actualización: Marzo 2026*
