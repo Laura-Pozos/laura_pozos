@@ -251,7 +251,7 @@ run;
 
 ## 🔗 Próxima guía
 
-En [4. DATA Step vs PROC Step](./04-data-vs-proc.html)
+En [4. Pasos DATA vs Pasos PROC](./04-data-vs-proc.html)
 veremos las diferencias clave entre ambos tipos de pasos.
 
 ---
